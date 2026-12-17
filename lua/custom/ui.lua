@@ -2,11 +2,24 @@
 local M = {}
 
 M.base2 = {
-  theme = "onedark",
-  hl_override = { Comment = { italic = true }, ["@comment"] = { italic = true } },
+	theme = "onedark",
+	hl_override = { Comment = { italic = true }, ["@comment"] = { italic = true } },
 }
 
 M.ui = { statusline = { theme = "default" }, cmp = { style = "default" } }
-M.dashboard = { load_on_startup = true }
+M.dashboard = {
+	load_on_startup = true,
+	header = {
+		[[          ▀████▀▄▄              ▄█ ]],
+		[[            █▀    ▀▀▄▄▄▄▄    ▄▄▀▀█ ]],
+		[[    ▄        █          ▀▀▀▀▄  ▄▀  ]],
+		[[   ▄▀ ▀▄      ▀▄              ▀▄▀  ]],
+		[[  ▄▀    █     █▀   ▄█▀▄      ▄█    ]],
+		[[  ▀▄     ▀▄  █     ▀██▀     ██▄█   ]],
+		[[   ▀▄    ▄▀ █   ▄██▄   ▄  ▄  ▀▀ █  ]],
+		[[    █  ▄▀  █    ▀██▀    ▀▀ ▀▀  ▄▀  ]],
+		[[   █   █  █      ▄▄           ▄▀   ]],
+	},
+}
 
 return M
